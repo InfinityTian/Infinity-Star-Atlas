@@ -1,5 +1,16 @@
 # 青天星图 · Infinity Star Atlas
 
+**[第三版 / Third Edition](https://github.com/InfinityTian/Infinity-Star-Atlas/releases/tag/v3.0.0)** · [第二版 / Second Edition](https://github.com/InfinityTian/Infinity-Star-Atlas/releases/tag/v2.0.0) · [试读 / Preview](https://infinitytian.com/projects/infinity-star-atlas/)
+
+| 版本 / Edition | 中文 PDF | English PDF | SHA-256 |
+| --- | --- | --- | --- |
+| 第三版 · v3.0.0 | [详细版](https://github.com/InfinityTian/Infinity-Star-Atlas/releases/download/v3.0.0/Infinity-Star-Atlas-3.0-Detailed-ZH.pdf) ·  [简化版](https://github.com/InfinityTian/Infinity-Star-Atlas/releases/download/v3.0.0/Infinity-Star-Atlas-3.0-Compact-ZH.pdf) | [Detailed](https://github.com/InfinityTian/Infinity-Star-Atlas/releases/download/v3.0.0/Infinity-Star-Atlas-3.0-Detailed-EN.pdf) ·  [Compact](https://github.com/InfinityTian/Infinity-Star-Atlas/releases/download/v3.0.0/Infinity-Star-Atlas-3.0-Compact-EN.pdf) | [校验值](https://github.com/InfinityTian/Infinity-Star-Atlas/releases/download/v3.0.0/SHA256SUMS.txt) |
+| 第二版 · v2.0.0 | [详细版](https://github.com/InfinityTian/Infinity-Star-Atlas/releases/download/v2.0.0/Infinity-Star-Atlas-2nd-Detailed-ZH.pdf) ·  [简化版](https://github.com/InfinityTian/Infinity-Star-Atlas/releases/download/v2.0.0/Infinity-Star-Atlas-2nd-Compact-ZH.pdf) | [Detailed](https://github.com/InfinityTian/Infinity-Star-Atlas/releases/download/v2.0.0/Infinity-Star-Atlas-2nd-Detailed-EN.pdf) ·  [Compact](https://github.com/InfinityTian/Infinity-Star-Atlas/releases/download/v2.0.0/Infinity-Star-Atlas-2nd-Compact-EN.pdf) | [校验值](https://github.com/InfinityTian/Infinity-Star-Atlas/releases/download/v2.0.0/SHA256SUMS.txt) |
+
+第二、三版详细版各 472 页，简化版各 124 页。各版资料来源和署名见对应 PDF。
+
+## 第一版存档 / First Edition Archive
+
 **正式第一版 / First Edition · v1.0.0**　｜　制图 / Author: **Infinity**　｜　2026-12-01
 
 一套按 J2000.0 坐标绘制的全天 PDF 星图。详细版适合逐图寻星，简化版适合带到观测现场快速翻阅；两版均含全天索引、局部详图和目视极限星等测量图。
